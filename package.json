@@ -1,0 +1,26 @@
+{
+	"name": "freight-pdf-parser",
+	"version": "1.0.0",
+	"description": "Parser PDF z danymi freight do formatu CSV",
+	"main": "convert.js",
+	"type": "module",
+	"scripts": {
+		"convert": "node convert.js",
+		"monitor": "node monitor.js",
+		"view": "node view.js",
+		"view-stt": "node view.js",
+		"test": "echo \"Brak testów\" && exit 1"
+	},
+	"keywords": [
+		"pdf",
+		"parser",
+		"freight",
+		"csv",
+		"logistics"
+	],
+	"author": "",
+	"license": "ISC",
+	"dependencies": {
+		"pdf-parse-fork": "^1.2.0"
+	}
+}
